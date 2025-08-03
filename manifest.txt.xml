@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>C:\Users\USUARIO\OneDrive - SENA\ACTIVIDADES SENA\ADSO\COMPONENTE TECNICO\Fase 3 AP7\visual studio\TresEnRaya\JuegoTresEnRaya.jar</jar>
+  <outfile>C:\Users\USUARIO\OneDrive - SENA\ACTIVIDADES SENA\ADSO\COMPONENTE TECNICO\Fase 3 AP7\visual studio\TresEnRaya\JuegoTresEnRaya.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>true</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon>C:\Users\USUARIO\OneDrive - SENA\ACTIVIDADES SENA\ADSO\COMPONENTE TECNICO\Fase 3 AP7\visual studio\TresEnRaya\7317174.ico</icon>
+  <jre>
+    <path>%JAVA_HOME%;%PATH%</path>
+    <requiresJdk>false</requiresJdk>
+    <requires64Bit>false</requires64Bit>
+    <minVersion></minVersion>
+    <maxVersion></maxVersion>
+  </jre>
+</launch4jConfig>
